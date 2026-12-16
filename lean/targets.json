@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f3aa90aaf92206df0f9a47282f2ef4c31989f6764e22f21a22576bf472b43db0",
-      "source": {
-        "revision": "c65dc895d6c9e444467a84c73b03a110dc60219f",
-        "path": "README.md",
-        "sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd",
-        "authors": [
-          "Žiga Virk"
-        ],
-        "locator": "Open Problem Garden, node 37151, Discussion, dimensions at least four",
-        "prior_credit": "The Garden states the dimension comparison. Žiga Virk gives a stronger realization theorem for every countable group."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $d\\ge4$, some $S\\subseteq\\mathbb R^d$ and $x\\in S$ have a nonidentity element of finite order in $\\pi_1(S,x)$.",
@@ -35,7 +23,43 @@
           "title": "每个至少四维的欧氏空间中都有基本群含扭元的子集",
           "value": "在四维中实现二阶循环群后，补零坐标即可得到全部更高维的例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Four is included. The exponent n in the Lean predicate is independent of the dimension d.",
+        "correspondence": {
+          "conclusion": "Each dimension must admit a subset with a based loop of nontrivial finite order.",
+          "correspondence": "The same finite-order test is used in the three dimension cases. The exponent need not be minimal.",
+          "definitions": "The subtype carries the subspace topology. FundamentalGroup S x uses loops based at x modulo homotopy relative to the endpoints.",
+          "hypotheses": "The dimension is universally quantified outside all the witness quantifiers.",
+          "reviewer": "site-review-TdkUQGdPNBWlTrZaB2B-Y62VXbGchwwh4j9SwXYHIew",
+          "scope": "The four-dimensional witness of Virk's Theorem 18 for the cyclic group of order two embeds homeomorphically onto its image under coordinate padding. Projection onto the first four coordinates is the inverse on the image.",
+          "source_statement": "For every integer $d\\ge4$, some $S\\subseteq\\mathbb R^d$ and $x\\in S$ have a nonidentity element of finite order in $\\pi_1(S,x)$."
+        },
+        "dependencies": "Mathlib fundamental groups of pointed subspaces of finite-dimensional real Euclidean space.",
+        "domains": "Take any integer dimension at least four. Use the subspace topology and an arbitrary choice of witness subset and basepoint for each dimension.",
+        "evidence": {
+          "audit_sha256": "1f8780b28b9cd7cbe108e6f77fae735c0a04d1f77b332e857369713b3e456266",
+          "owner_pull_request": 1,
+          "proposal_sha256": "874b01658efadc73fca711016246931745002209fe4c75fa94996e414f55fcff"
+        },
+        "nonvacuity": "The cyclic group of order two is countable and its nonidentity element squares to one.",
+        "preparer": "site-publication-c65dc895d6c9e444467a84c73b03a110dc60219f",
+        "reviewer": "site-review-TdkUQGdPNBWlTrZaB2B-Y62VXbGchwwh4j9SwXYHIew",
+        "source_sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd",
+        "target_digest": "f3aa90aaf92206df0f9a47282f2ef4c31989f6764e22f21a22576bf472b43db0"
+      },
+      "source": {
+        "authors": [
+          "Žiga Virk"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, dimensions at least four",
+        "path": "README.md",
+        "prior_credit": "The Garden states the dimension comparison. Žiga Virk gives a stronger realization theorem for every countable group.",
+        "revision": "c65dc895d6c9e444467a84c73b03a110dc60219f",
+        "sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd"
+      },
+      "state": "ready",
+      "target_digest": "f3aa90aaf92206df0f9a47282f2ef4c31989f6764e22f21a22576bf472b43db0"
     }
   }
 }
