@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110324-DBA4-TorsionInEuclideanSubsetsFromDimensionFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f3aa90aaf92206df0f9a47282f2ef4c31989f6764e22f21a22576bf472b43db0",
+      "source": {
+        "revision": "c65dc895d6c9e444467a84c73b03a110dc60219f",
+        "path": "README.md",
+        "sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd",
+        "authors": [
+          "Žiga Virk"
+        ],
+        "locator": "Open Problem Garden, node 37151, Discussion, dimensions at least four",
+        "prior_credit": "The Garden states the dimension comparison. Žiga Virk gives a stronger realization theorem for every countable group."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $d\\ge4$, some $S\\subseteq\\mathbb R^d$ and $x\\in S$ have a nonidentity element of finite order in $\\pi_1(S,x)$.",
+          "title": "Euclidean subsets with torsion in every dimension at least four",
+          "value": "The cyclic group of order two suffices in dimension four. Adding zero coordinates gives all higher dimensions."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge4$，都存在 $S\\subseteq\\mathbb R^d$ 和 $x\\in S$，使 $\\pi_1(S,x)$ 有非单位的有限阶元素。",
+          "title": "每个至少四维的欧氏空间中都有基本群含扭元的子集",
+          "value": "在四维中实现二阶循环群后，补零坐标即可得到全部更高维的例子。"
+        }
+      }
+    }
+  }
 }
