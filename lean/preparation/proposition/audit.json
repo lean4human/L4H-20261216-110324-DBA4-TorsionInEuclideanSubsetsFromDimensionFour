@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension three is excluded by the bound.",
+      "clause": "dimension",
+      "conclusion": "Each admissible dimension has its own witness.",
+      "definitions": "The space is the Euclidean one on that many coordinates.",
+      "dependencies": "Uses the Euclidean space family of Mathlib.",
+      "hypotheses": "Only the lower bound restricts the dimension.",
+      "nonvacuity": "Dimension four is realized by a compact subset.",
+      "quantifiers": "Universal over the natural number dimensions.",
+      "scope_and_credit": "The sentence names all dimensions from four on.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four is included in the claim and three is not.",
+      "clause": "minimum",
+      "conclusion": "The claim starts at dimension four and runs upward.",
+      "definitions": "At least four refers to the order on the naturals.",
+      "dependencies": "Uses the order on the natural numbers.",
+      "hypotheses": "Dimensions below four are not claimed.",
+      "nonvacuity": "Dimension four has an explicit realization.",
+      "quantifiers": "The bound is a hypothesis on the dimension.",
+      "scope_and_credit": "The sentence writes the same bound on the dimension.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Witnesses may be taken compact and path-connected.",
+      "clause": "positive",
+      "conclusion": "Some subset has torsion in its fundamental group.",
+      "definitions": "A positive answer means a witness exists.",
+      "dependencies": "Uses the same existence predicate as the problem row.",
+      "hypotheses": "None beyond the dimension bound.",
+      "nonvacuity": "Virk realizes every countable group in four-space.",
+      "quantifiers": "Existential inside each admissible dimension.",
+      "scope_and_credit": "Credit for the realization goes to Virk.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Path-connected witnesses make the basepoint immaterial.",
+      "clause": "group",
+      "conclusion": "The witness element lives in that group.",
+      "definitions": "The fundamental group of the subset at the basepoint.",
+      "dependencies": "Uses the fundamental group of the pinned Mathlib.",
+      "hypotheses": "The basepoint lies in the witness subset.",
+      "nonvacuity": "The two-element group is realized.",
+      "quantifiers": "Existential over basepoints and elements.",
+      "scope_and_credit": "The sentence inherits the notion from the problem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order two already suffices and is realizable.",
+      "clause": "power",
+      "conclusion": "The witness has finite order above one.",
+      "definitions": "Finite order is read as in the problem row above.",
+      "dependencies": "Uses group powers and the naturals.",
+      "hypotheses": "Positive exponent and nonidentity element.",
+      "nonvacuity": "The projective plane in four-space gives order two.",
+      "quantifiers": "Existential over positive exponents.",
+      "scope_and_credit": "The sentence inherits the notion from the problem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "874b01658efadc73fca711016246931745002209fe4c75fa94996e414f55fcff",
+  "repository": "lean4human/L4H-20261216-110324-DBA4-TorsionInEuclideanSubsetsFromDimensionFour",
+  "reviewer_operation": "site-review-TdkUQGdPNBWlTrZaB2B-Y62VXbGchwwh4j9SwXYHIew",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed sentence says the corresponding problem in higher dimensions has a positive answer for every dimension at least four. The target is the universal statement over those dimensions of the same existence predicate, which is the printed claim.",
+  "source_digest": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd",
+  "target_id": "proposition"
+}

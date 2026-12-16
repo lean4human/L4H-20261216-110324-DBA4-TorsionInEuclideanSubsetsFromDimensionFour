@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\mathbb R^n",
+      "id": "dimension",
+      "lean_fragment": "∀ d : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n \\geq 4",
+      "id": "minimum",
+      "lean_fragment": "4 ≤ d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive answer",
+      "id": "positive",
+      "lean_fragment": "torsion37151 d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "corresponding problem",
+      "id": "group",
+      "lean_fragment": "g : FundamentalGroup S x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "corresponding problem",
+      "id": "power",
+      "lean_fragment": "0 < n ∧ g ≠ 1 ∧ g ^ n = 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c65dc895d6c9e444467a84c73b03a110dc60219f",
+  "reading": {
+    "en": {
+      "contribution": "The cyclic group of order two suffices in dimension four. Adding zero coordinates gives all higher dimensions.",
+      "credit": "The Garden states the dimension comparison. Žiga Virk gives a stronger realization theorem for every countable group.",
+      "motivation": "The jump from dimension two to four leaves dimension three undecided.",
+      "statement": "For every integer $d\\ge4$, some $S\\subseteq\\mathbb R^d$ and $x\\in S$ have a nonidentity element of finite order in $\\pi_1(S,x)$.",
+      "title": "Euclidean subsets with torsion in every dimension at least four"
+    },
+    "zh": {
+      "contribution": "在四维中实现二阶循环群后，补零坐标即可得到全部更高维的例子。",
+      "credit": "题库给出各维数的对照。Žiga Virk 的实现定理覆盖任意可数群。",
+      "motivation": "二维和四维的结论相反，恰好留下三维问题。",
+      "statement": "对每个整数 $d\\ge4$，都存在 $S\\subseteq\\mathbb R^d$ 和 $x\\in S$，使 $\\pi_1(S,x)$ 有非单位的有限阶元素。",
+      "title": "每个至少四维的欧氏空间中都有基本群含扭元的子集"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110324-DBA4-TorsionInEuclideanSubsetsFromDimensionFour",
+  "review_scope": {
+    "boundary_cases": "Four is included. The exponent n in the Lean predicate is independent of the dimension d.",
+    "correspondence": {
+      "conclusion": "Each dimension must admit a subset with a based loop of nontrivial finite order.",
+      "correspondence": "The same finite-order test is used in the three dimension cases. The exponent need not be minimal.",
+      "definitions": "The subtype carries the subspace topology. FundamentalGroup S x uses loops based at x modulo homotopy relative to the endpoints.",
+      "hypotheses": "The dimension is universally quantified outside all the witness quantifiers.",
+      "reviewer": "site-review-TdkUQGdPNBWlTrZaB2B-Y62VXbGchwwh4j9SwXYHIew",
+      "scope": "The four-dimensional witness of Virk's Theorem 18 for the cyclic group of order two embeds homeomorphically onto its image under coordinate padding. Projection onto the first four coordinates is the inverse on the image.",
+      "source_statement": "For every integer $d\\ge4$, some $S\\subseteq\\mathbb R^d$ and $x\\in S$ have a nonidentity element of finite order in $\\pi_1(S,x)$."
+    },
+    "dependencies": "Mathlib fundamental groups of pointed subspaces of finite-dimensional real Euclidean space.",
+    "domains": "Take any integer dimension at least four. Use the subspace topology and an arbitrary choice of witness subset and basepoint for each dimension.",
+    "nonvacuity": "The cyclic group of order two is countable and its nonidentity element squares to one.",
+    "preparer": "site-publication-c65dc895d6c9e444467a84c73b03a110dc60219f",
+    "reviewer": "site-review-TdkUQGdPNBWlTrZaB2B-Y62VXbGchwwh4j9SwXYHIew",
+    "source_sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd",
+    "target_digest": "f3aa90aaf92206df0f9a47282f2ef4c31989f6764e22f21a22576bf472b43db0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Žiga Virk"
+    ],
+    "locator": "Open Problem Garden, node 37151, Discussion, dimensions at least four",
+    "path": "README.md",
+    "prior_credit": "The Garden states the dimension comparison. Žiga Virk gives a stronger realization theorem for every countable group.",
+    "revision": "c65dc895d6c9e444467a84c73b03a110dc60219f",
+    "sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd"
+  },
+  "source_digest": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd",
+  "sources": {
+    "README.md": {
+      "sha256": "6da37855a8846db925636e05122ab193aae17d94e1125e750caf6a322bcc6ebd"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup\nimport Mathlib.Analysis.InnerProductSpace.PiL2\n\ndef torsion37151 (d : ℕ) : Prop :=\n  ∃ (S : Set (EuclideanSpace ℝ (Fin d))) (x : S) (g : FundamentalGroup S x)\n    (n : ℕ), 0 < n ∧ g ≠ 1 ∧ g ^ n = 1\n\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 4 ≤ d → torsion37151 d",
+    "state": "preparing",
+    "target_digest": "f3aa90aaf92206df0f9a47282f2ef4c31989f6764e22f21a22576bf472b43db0"
+  },
+  "target_id": "proposition"
+}
